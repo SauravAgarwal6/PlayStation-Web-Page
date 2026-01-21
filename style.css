@@ -1,0 +1,445 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.sony-banner{
+    width: 100%;
+    height: 36px;
+    background-color: black;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.sony-logo{
+    height: 100%;
+    width: 100px;
+    background-image: url("/Assets/Sony.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.navbar{
+    width: 100%;
+    height: 64px;
+    background-color: #fff;
+    /* border: 1px solid black; */
+    position: sticky;
+    top: 0;
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    z-index: 100;
+}
+.navbar-logo>img{
+    height: 35px;
+}
+.navlinks{
+    display: flex;
+    list-style: none;
+    padding: 0 15px;
+
+}
+.navlinks > li{
+    padding: 10px;
+    padding-left: 2px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 550;
+}
+.navlinks > li:hover{
+    color: rgb(34, 34, 236);
+}
+.signin-search-wrapper{
+    margin-left: auto;
+}
+.signin-search-wrapper>button{
+    background-color: #0068bd;
+    color: white;
+    border: none;
+    padding: 5px 12px;
+    font-size: 1.01rem;
+    font-weight: 600;
+    border-radius: 13px;
+    cursor: pointer;
+    margin-right: 20px;
+}
+.search{
+    cursor: pointer;
+}
+.hero-banner{
+    width: 100%;
+    min-height: 130vh;
+    background-image: url(/Assets/hero.jpeg);
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero-banner>img{
+    height:180px;
+    margin-top: 160px;
+}
+.about-container{
+    min-height: 100vh;
+    width: 100%;
+    background-color: #121314;
+    padding: 100px 0;
+}
+.about-ps {
+    font-family: -apple-system, BlinkMacSystemFont, 
+                 "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    width: 70vw;
+    min-height: 70vh;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: none; /* remove debug border */
+}
+
+.ps-content {
+    width: 45%;
+    color: #ffffff;
+}
+
+.ps-content h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 32px;
+}
+
+.ps-content p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #cfcfcf;
+}
+.video-container {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.4s ease;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 360px;        /* adjust height as needed */
+    border: none;
+    border-radius: 12px;
+}
+.video-container:hover{
+    transform: scale(1.05);
+}
+
+.ceo-container{
+    width: 70vw;
+    height: 70vh;
+    margin: 100px auto 0 auto;
+    /* border: 2px solid white; */
+    position: relative;
+    
+}
+
+.ceo-image{
+    height: 450px;
+    width: 450px;
+    /* border: 1px solid white; */
+    border-radius: 10px;
+    position: absolute;
+    background-color: aqua;
+    top: 10%;
+    left:9%;
+    background-image: url(/Assets/ceoimage.png);
+    background-position: center;
+    background-size: cover;
+
+    
+}
+.ceo-content{
+    height: 280px;
+    width: 620px;
+    /* border: 1px solid white; */
+    position: absolute;
+    top: 50%;
+    left: 46%;
+    color: white;
+    background-color: #000;
+    padding: 30px ;
+    border-radius: 10px;
+}
+.ceo-content p {
+    font-family: -apple-system, BlinkMacSystemFont, 
+                 "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 20px;
+    line-height: 1.6;
+    font-weight: 300;
+    color: #ffffff;
+    font-style: italic;
+}
+.ceo-name {
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    color: #ffffff;
+}
+
+.ceo-title {
+    font-style: normal;
+    font-weight: 300;
+    font-size: 14px;
+    color: #b5b5b5;
+}
+/* font finder extension download */
+.carousal-container{
+    background-color: black;
+    color: white;
+    width: 100%;
+    height: 100vh;
+    /* border: 2px solid white; */
+
+}
+.carousal-container > h5{
+    padding-top: 15px;
+    text-align: center;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    word-spacing: 5px;
+    font-size: 14px;
+}
+.carousal-container>h2{
+    text-align: center;
+    font-weight: normal;
+    font-size: 36px;
+}
+.swiper {
+  width: 100%;
+  /* height: 90vh; */
+  padding: 40px 0;
+}
+
+.swiper-wrapper {
+  align-items: center;
+}
+
+.swiper-slide {
+  height: 450px;
+  border-radius: 20px;
+  /* background: #333; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  color: white;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+.swiper-slide>img{
+    height: 80%;
+    width: 100%;
+    object-fit: cover;
+
+}
+
+/* Side slides */
+.swiper-slide-prev,
+.swiper-slide-next {
+  opacity: 0.4;
+  transform: scale(0.85);
+}
+
+/* Active slide */
+.swiper-slide-active {
+  opacity: 1;
+  transform: scale(1);
+  z-index: 2;
+}
+
+/* Navigation buttons */
+.swiper-button-prev,
+.swiper-button-next {
+  color: #fff;
+  background: rgba(0,0,0,0.6);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+}
+
+.swiper-button-prev::after,
+.swiper-button-next::after {
+  font-size: 18px;
+}
+
+.more-games-container{
+    min-height: 80vh;
+    width: 100%;
+    /* border: 5px solid red; */
+    background-image: url(/Assets/games.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+.overlay{
+    height: 500px;
+    width: 500px;
+    /* border: 5px solid red; */
+    position: absolute;
+    top: 50%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+    padding-left: 20px;
+    color: white;
+}
+.overlay>img{
+    width: 80%;
+    margin-top: 50px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.overlay>h1{
+    font-size: 2.3rem;
+    margin-top: 45px;
+    font-weight: lighter;
+    letter-spacing: 2px;
+}
+.overlay>p{
+    margin-top: 30px;
+    color: grey;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 600;
+}
+.overlay>button{
+    background-color: #fff;
+    padding: 8px 20px;
+    border-radius: 20px;
+    border: 2px solid transparent;
+    outline: 2px solid black;
+    font-weight: 800;
+    margin-top: 30px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.overlay>button:hover{
+    background-color: gainsboro;
+    border: 2px solid black;
+    outline: 2px solid white;
+}
+.studio-container{
+    min-height: 100vh;
+    background-color: white;
+    width: 100%;
+    /* border: 5px solid black; */
+    padding: 50px;
+}
+.studio-container>h1{
+    text-align: center;
+    font-weight: lighter;
+    margin-bottom: 100px;
+}
+.studio-container>.grid1{
+    /* border: 2px solid red; */
+    padding: 20px;
+    width: 90%;
+    margin: 20px auto 20px auto;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+.studio-container>.grid1>div{
+    height: 500px;
+    width: 100%;
+    background-color: #eeeeee;
+    /* border: 1px solid black; */
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+}
+.studio-container>.grid1>div>img{
+    height: 210px;
+    width: 100%;
+    object-fit: contain;
+}
+.studio-container>.grid1>div>p{
+    text-align: center;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 20px;
+    
+}
+.studio-container>.grid1>div>a{
+    margin-top: auto;
+    text-align: center;
+    text-decoration: none;
+    color: #0766b9;
+    font-weight: 550;
+}
+.studio-container>.grid1>div>a:hover{
+    text-decoration: underline;
+
+}
+.studio-container>.grid2{
+    /* border: 2px solid red; */
+    padding: 20px;
+    width: 90%;
+    margin: 0px auto 20px auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+.studio-container>.grid2>div{
+    height: 600px;
+    width: 100%;
+    background-color: #eeeeee;
+    /* border: 1px solid black; */
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+}
+.studio-container>.grid2>div>img{
+    height: 270px;
+    padding-bottom: 15px;
+    width: 100%;
+    object-fit: contain;
+}
+.studio-container>.grid2>div>p{
+    text-align: center;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 20px;
+    
+}
+.studio-container>.grid2>div>a{
+    margin-top: auto;
+    text-align: center;
+    text-decoration: none;
+    color: #0766b9;
+    font-weight: 550;
+}
+.studio-container>.grid2>div>a:hover{
+    text-decoration: underline;
+
+}
+
+.spiderman{
+    background-image: url(/Assets/Spriderman2.png);
+}
+
+.spiderman button:last-of-type{
+    color: white;
+    background-color: #7e5859;
+    border: 2px solid transparent;
+    outline: 2px solid transparent;
+    margin-left: 10px;
+}
+.spiderman button:last-of-type:hover{
+    border: 2px solid black;
+    outline: 2px solid rgba(220,220,220,0.232);
+}
+
